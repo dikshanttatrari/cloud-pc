@@ -20,9 +20,9 @@ A full Linux desktop accessible from your browser with:
 
 ## Environment Variables (Set in Space Secrets)
 
-- `CLOUD_PC_PASSWORD` - Login password
-- `JWT_SECRET` - Random string for JWT tokens
-- `TELEGRAM_API_ID` - From my.telegram.org
-- `TELEGRAM_API_HASH` - From my.telegram.org
-- `TELEGRAM_SESSION` - Session string from telegram-login.js
-- `TELEGRAM_CHAT_ID` - Your storage group/channel ID
+- `CLOUD_PC_PASSWORD`
+- `JWT_SECRET`
+- `TELEGRAM_API_ID`
+- `TELEGRAM_API_HASH`
+- `TELEGRAM_SESSION`
+- `TELEGRAM_CHAT_ID`
